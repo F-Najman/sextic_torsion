@@ -1,0 +1,5 @@
+FIELDLMFDB E_25^(6): polredabs x^6 - 2*x^5 + 3*x^3 - 2*x - 1 ; disc 28037 ; signature (2,2) ; LMFDB 6.2.28037.1 ; sextic fields with |disc| 28037: ['6.2.28037.1']
+FIELDLMFDB E_37: polredabs x^6 - x^5 - 7*x^4 + 2*x^3 + 7*x^2 - 2*x - 1 ; disc 300125 ; signature (6,0) ; LMFDB 6.6.300125.1 ; sextic fields with |disc| 300125: ['6.6.300125.1']
+FIELDLMFDB E_{4,12}: polredabs x^6 - 2*x^3 + 9*x^2 + 6*x + 2 ; disc -419904 ; signature (0,3) ; LMFDB 6.0.419904.2 ; sextic fields with |disc| 419904: ['6.0.419904.1', '6.0.419904.2', '6.0.419904.3', '6.2.419904.1', '6.4.419904.1']
+FIELDLMFDB E_{2,24}: polredabs x^6 - 2*x^4 + 2*x^2 - 3 ; disc 231852 ; signature (2,2) ; LMFDB 6.2.231852.1 ; sextic fields with |disc| 231852: ['6.2.231852.1']
+FIELDS6_DONE

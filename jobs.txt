@@ -192,6 +192,7 @@ logs/group_list.log	python3 group_list.py	GROUPLIST_DONE
 logs/global_table.log	python3 global_table.py	GLOBALTABLE_DONE
 logs/lmfdb_ranks.log	python3 lmfdb_ranks.py	RANKS_DONE OK
 logs/verify_sporadic_curves.log	magma -n -b verify_sporadic_curves.m	SPORADIC_DONE
+logs/fields6.log	python3 fields6.py	FIELDS6_DONE
 # ---- independent recomputations (see README, "Independent recomputations") ----
 independent/logs/doubled_cuspidal_45.log	magma -n -b independent/doubled_cuspidal_45.m	C45_DOUBLED_CHECK_DONE	^C45_DOUBLED_CHECK_DONE divisors 19048 failures 0 
 independent/logs/doubled_cuspidal_3_21.log	magma -n -b independent/doubled_cuspidal_3_21.m	C3C21_DOUBLED_CHECK_DONE	^C3C21_DOUBLED_CHECK_DONE divisors 2608 failures 0 
